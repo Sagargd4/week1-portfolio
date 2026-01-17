@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="portfolio.css" />
+    <script src="portfolio.js"></script>
+</head>
+
+<body>
+
+
+    <header class="header">
+        <div class="logo">HEY!! IT'S ME :)</div>
+        <nav class="nav" aria-label="Main Navigation">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a hrehref="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+        <section id="home" class="hero">
+            <h1>Hello, I'm <span>Sagar Gaud</span></h1>
+            <p>Java Developer | Web Developer</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </section>
+
+
+
+        <section id="about" class="about">
+            <h2>About Me</h2>
+            <p>
+                I am a passionate Java developer with interest in building scalable
+                web applications and solving real-world problems.
+            </p>
+        </section>
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill">Java</div>
+                <div class="skill">HTML5</div>
+                <div class="skill">CSS3</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">Spring Boot</div>
+                <div class="skill">SQL</div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                <article class="project-card">
+                    <h3>House Rental System</h3>
+                    <p>Web app to find rental houses using Java and MySQL.</p>
+                </article>
+                <article class="project-card">
+                    <h3>Smart Attendance System</h3>
+                    <p>Blockchain-based attendance management system.</p>
+                </article>
+                <article class="project-card">
+                    <h3>Portfolio Website</h3>
+                    <p>Responsive personal portfolio using HTML & CSS.</p>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2>Contact Me</h2>
+            <form class="contact-form">
+                <label>
+                    Name
+                    <input type="text" required />
+                </label>
+                <label>
+                    Email
+                    <input type="email" required />
+                </label>
+                <label>
+                    Message
+                    <textarea required></textarea>
+                </label>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <p>© 2026 Sagar Gaud. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
